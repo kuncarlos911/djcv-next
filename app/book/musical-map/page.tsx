@@ -83,7 +83,7 @@ const collections = [
     intro: "Playlists, mixes and other places to discover music.",
     items: [
       ["¡No Entraron pero se Quedaron!", "The songs that didn't make the main playlist but stayed with us.", "https://open.spotify.com/playlist/4f6u4Qa0CsMmO9zj5nD4Yx?si=689c4bde40444415"],
-      ["Músicas Sospechosas", "Sarah DJ Conga on Spotify.", "https://open.spotify.com/user/sarahdjconga"],
+      ["Músicas Sospechosas", "Spotify Profile of Sarah, music from all over the world.", "https://open.spotify.com/user/sarahdjconga"],
       ["SoundCloud", "Discover mixes and music.", "https://soundcloud.com/discover"],
       ["Mixcloud", "DJ mixes and radio shows.", "https://www.mixcloud.com/"],
     ],
