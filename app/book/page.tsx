@@ -229,7 +229,7 @@ export default function BookPage() {
             </p>
 
             <h3 className="mt-3 text-2xl font-bold">
-              Available for pre-order
+              Available for order
             </h3>
 
             <p className="mt-3 text-sm opacity-70">
