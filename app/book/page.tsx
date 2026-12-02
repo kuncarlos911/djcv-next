@@ -228,12 +228,8 @@ export default function BookPage() {
               Kindle edition
             </p>
 
-            <h3 className="mt-3 text-2xl font-bold">
-              Available for order
-            </h3>
-
             <p className="mt-3 text-sm opacity-70">
-               Reserve your ebook on Amazon and get ready to start the journey.
+               Buy your ebook on Amazon and get ready to start the journey.
                Read it on any Kindle device, or use the free Kindle app on your
                smartphone or tablet. No Kindle device required.
             </p>
