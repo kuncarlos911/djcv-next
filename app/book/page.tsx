@@ -244,7 +244,7 @@ export default function BookPage() {
               rel="noreferrer"
               className="mt-6 inline-block rounded-2xl bg-black px-7 py-3 font-semibold text-white transition hover:opacity-90"
             >
-              Pre-order the ebook on Amazon →
+              Order the ebook on Amazon →
             </a>
           </div>
 
