@@ -254,16 +254,12 @@ export default function BookPage() {
               Paperback edition
             </p>
 
-            <h3 className="mt-3 text-2xl font-bold">
-              Coming December 1, 2026
-            </h3>
-
             <p className="mt-3 text-sm opacity-70">
               The printed edition is available since December 1.
             </p>
             
             <a
-              href="https://www.amazon.es/dp/B0HQGG8TCG/ref=tmm_kin_swatch_0?_encoding=UTF8&th=1"
+              href="https://www.amazon.es/dp/B0HQJYC2RR/ref=tmm_pap_swatch_0?_encoding=UTF8&twDim=1&th=1"
               target="_blank"
               rel="noreferrer"
               className="mt-6 inline-block rounded-2xl bg-black px-7 py-3 font-semibold text-white transition hover:opacity-90"
