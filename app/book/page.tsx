@@ -259,8 +259,17 @@ export default function BookPage() {
             </h3>
 
             <p className="mt-3 text-sm opacity-70">
-              The printed edition will be available on December 1.
+              The printed edition is available since December 1.
             </p>
+            
+            <a
+              href="https://www.amazon.es/dp/B0HQGG8TCG/ref=tmm_kin_swatch_0?_encoding=UTF8&th=1"
+              target="_blank"
+              rel="noreferrer"
+              className="mt-6 inline-block rounded-2xl bg-black px-7 py-3 font-semibold text-white transition hover:opacity-90"
+            >
+              Order the paperback on Amazon →
+            </a>
           </div>
         </section>
 
